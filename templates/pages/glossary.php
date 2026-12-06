@@ -4,7 +4,7 @@
 <form method="get" action="/glossary" data-async class="filters" role="search">
   <label for="q"><?= e(t('glossary.search')) ?></label>
   <input id="q" type="search" name="q" value="<?= e($q) ?>">
-  <button type="submit"><?= e(t('decisions.apply')) ?></button>
+  <button type="submit"><?= e(t('glossary.searchButton')) ?></button>
 </form>
 
 <div <?= async_attrs() ?>>
