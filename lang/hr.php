@@ -40,7 +40,7 @@ return [
         'updates'       => 'Što sam propustio',
         'status'        => 'Gdje smo sada',
         'team'          => 'Tim',
-        'rules'         => 'Pravila tima',
+        'rules'         => 'Sastanci i pravila tima',
         'decisions'     => 'Odluke',
         'glossary'      => 'Pojmovnik',
         'resources'     => 'Resursi',
@@ -130,7 +130,7 @@ return [
         'empty'     => 'U ovom projektu još nema nikoga.',
     ],
     'rules' => [
-        'title'   => 'Pravila tima',
+        'title'   => 'Sastanci i pravila tima',
         'heading' => 'Kako radimo zajedno',
         'empty'   => 'Tim još nije napisao pravila.',
     ],
@@ -287,6 +287,7 @@ return [
         ],
     ],
     'glossary' => [
+        'searchButton' => 'Traži',
         'title'      => 'Pojmovnik',
         'search'     => 'Pretraži pojmove',
         'empty'      => 'Nijedan pojam ne odgovara pretrazi.',

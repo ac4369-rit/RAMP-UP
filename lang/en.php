@@ -40,7 +40,7 @@ return [
         'updates'       => 'What I missed',
         'status'        => 'Where are we now',
         'team'          => 'Team',
-        'rules'         => 'Team rules',
+        'rules'         => 'Meetings & team rules',
         'decisions'     => 'Decisions',
         'glossary'      => 'Glossary',
         'resources'     => 'Resources',
@@ -130,7 +130,7 @@ return [
         'empty'     => 'Nobody is in this project yet.',
     ],
     'rules' => [
-        'title'   => 'Team rules',
+        'title'   => 'Meetings & team rules',
         'heading' => 'How we work together',
         'empty'   => 'The team has not written any rules yet.',
     ],
@@ -287,6 +287,7 @@ return [
         ],
     ],
     'glossary' => [
+        'searchButton' => 'Search',
         'title'      => 'Glossary',
         'search'     => 'Search terms',
         'empty'      => 'No term matches your search.',

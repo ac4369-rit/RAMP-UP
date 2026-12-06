@@ -32,6 +32,7 @@
 
   <h2><?= e(t('home.steps')) ?></h2>
   <ol class="list steps">
+    <li><a href="/notifications"><?= e(t('notify.title')) ?></a></li>
     <li><a href="/profile"><?= e(t('profile.title')) ?></a></li>
     <li><a href="/access"><?= e(t('access.title')) ?></a></li>
     <li><a href="/buddy"><?= e(t('buddy.title')) ?></a></li>
