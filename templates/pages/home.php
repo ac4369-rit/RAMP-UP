@@ -31,5 +31,7 @@
     <li><a href="/hello"><?= e(t('hello.title')) ?></a></li>
     <li><a href="/rules"><?= e(t('rules.title')) ?></a></li>
     <li><a href="/notifications"><?= e(t('notify.title')) ?></a></li>
+    <li><a href="/notifications"><?= e(t('ask.title')) ?></a></li>
+    <li><a href="/notifications"><?= e(t('check.title')) ?></a></li>
   </ol>
 <?php endif; ?>
