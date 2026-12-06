@@ -25,7 +25,7 @@ INSERT INTO projects (name, description, audience, current_status, repo, quiz_ur
  'A web portal where customers can see their orders, download invoices and contact support in one place.',
  'Existing customers of a mid-sized online shop and the support team that answers their questions.',
  'Login and order history are finished. The invoice page is in progress and support chat starts next sprint.',
- 'ac4369-rit/project1', 'https://forms.example.com/atlas-quiz',
+ 'ac4369-rit/project1', 'https://docs.google.com/forms/d/e/1FAIpQLSct-U2AGk0FlRGmyBruLlnyHvsfBLDHImTSp6tj26WtnwUzvg/viewform?usp=publish-editor',
  4, 'Invoices', 'Customers can download every invoice as a PDF.',
  '2026-11-02', '2026-11-20', 1),
 ('Library Booking System',
