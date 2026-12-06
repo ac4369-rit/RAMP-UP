@@ -1,5 +1,9 @@
 <p><a href="/tasks">← <?= e(t('tasks.back')) ?></a></p>
 <h1><?= e(tc($task['title'])) ?></h1>
+
+<!-- UX-02: Clearer instructions for Task Detail -->
+<p class="meta"><?= e(t('task_detail.instructions')) ?></p>
+
 <?php require __DIR__ . '/../partials/flash.php'; ?>
 
 <p><?php $t = $task; require __DIR__ . '/../partials/task_meta.php'; ?></p>

@@ -259,6 +259,7 @@ return [
         'title'        => '決定事項ログ',
         'count'        => '{count, plural, other {#件の決定}}',
         'search'       => '決定事項を検索',
+        'place'        => '決定事項を検索',
         'area'         => '分野',
         'allAreas'     => 'すべての分野',
         'apply'        => '絞り込む',

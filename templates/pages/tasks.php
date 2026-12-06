@@ -1,6 +1,9 @@
 <h1><?= e(t('tasks.title')) ?></h1>
 <?php require __DIR__ . '/../partials/flash.php'; ?>
 
+<!-- UX-02: Instructions for My Tasks -->
+<p class="meta"><?= e(t('tasks.instructions')) ?></p>
+
 <?php if ($state === 'error'): ?>
   <?php $retryHref = $_SERVER['REQUEST_URI']; require __DIR__ . '/../partials/states.php'; ?>
 <?php elseif ($state === 'empty'): ?>

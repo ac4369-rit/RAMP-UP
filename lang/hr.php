@@ -258,6 +258,7 @@ return [
         'title'        => 'Dnevnik odluka',
         'count'        => '{count, plural, one {# odluka} few {# odluke} other {# odluka}}',
         'search'       => 'Pretraži odluke',
+        'place'       => 'Pretraži odluke',
         'area'         => 'Područje',
         'allAreas'     => 'Sva područja',
         'apply'        => 'Primijeni filtre',

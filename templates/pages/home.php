@@ -1,6 +1,13 @@
 <h1><?= e(t('home.hi', ['name' => $user['name']])) ?></h1>
 <?php require __DIR__ . '/../partials/flash.php'; ?>
 
+<!-- UX-01: Welcome message explaining RAMP-UP -->
+<section class="card" style="margin-bottom: 1.25rem;">
+  <h2><?= e(t('home.welcome_title')) ?></h2>
+  <p class="meta"><?= e(t('home.welcome_body')) ?></p>
+  <p><a class="btn btn-primary" href="/tasks"><?= e(t('home.welcome_cta')) ?></a></p>
+</section>
+
 <?php if ($state === 'error'): ?>
   <?php $retryHref = $_SERVER['REQUEST_URI']; require __DIR__ . '/../partials/states.php'; ?>
 <?php elseif ($project === null): ?>
@@ -31,5 +38,8 @@
     <li><a href="/buddy"><?= e(t('buddy.title')) ?></a></li>
     <li><a href="/hello"><?= e(t('hello.title')) ?></a></li>
     <li><a href="/rules"><?= e(t('rules.title')) ?></a></li>
+    <li><a href="/notifications"><?= e(t('notify.title')) ?></a></li>
+    <li><a href="/ask"><?= e(t('ask.title')) ?></a></li>
+    <li><a href="/check"><?= e(t('check.title')) ?></a></li>
   </ol>
 <?php endif; ?>

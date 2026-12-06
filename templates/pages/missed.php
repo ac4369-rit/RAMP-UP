@@ -18,9 +18,7 @@
   <?php elseif ($state === 'empty'): ?>
     <?php $messageKey = 'missed.empty'; require __DIR__ . '/../partials/states.php'; ?>
   <?php else: ?>
-    <?php if ($github['stale'] || $github['error']): ?>
       <div class="notice" role="status"><?= e(t($github['stale'] ? 'missed.githubStale' : 'missed.githubDown')) ?></div>
-    <?php endif; ?>
 
     <h2><?= e(t('missed.forRole', ['role' => t('role.' . $role)])) ?></h2>
     <?php if ($forRole): $items = $forRole; require __DIR__ . '/../partials/event_list.php'; ?>

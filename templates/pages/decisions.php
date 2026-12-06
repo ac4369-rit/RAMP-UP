@@ -3,7 +3,7 @@
 
 <form method="get" action="/decisions" data-async class="filters" role="search">
   <label for="q"><?= e(t('decisions.search')) ?></label>
-  <input id="q" type="search" name="q" value="<?= e($q) ?>">
+  <input id="q" type="search" name="q" value="<?= e($q) ?>" placeholder="<?= e(t('decisions.place')) ?>">
 
   <label for="area"><?= e(t('decisions.area')) ?></label>
   <select id="area" name="area">

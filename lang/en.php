@@ -257,7 +257,8 @@ return [
     'decisions' => [
         'title'        => 'Decision log',
         'count'        => '{count, plural, one {# decision} other {# decisions}}',
-        'search'       => 'Search decisions',
+        'search'       => 'Search a decision',
+        'place'       => 'Enter a keyword',
         'area'         => 'Area',
         'allAreas'     => 'All areas',
         'apply'        => 'Apply filters',

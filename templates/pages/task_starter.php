@@ -1,5 +1,12 @@
+<!-- UX-03: Visible Back link at the top of the page -->
+<p><a href="/tasks">← <?= e(t('tasks.back')) ?></a></p>
+
 <h1><?= e(t('tasks.starter.title')) ?></h1>
 <p class="meta"><?= e(t('tasks.starter.intro')) ?></p>
+
+<!-- UX-02: Clearer step-by-step instructions for Pick a Starter Task -->
+<p class="meta"><?= e(t('task_starter.instructions')) ?></p>
+
 <?php require __DIR__ . '/../partials/flash.php'; ?>
 
 <?php if ($state === 'error'): ?>
